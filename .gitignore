@@ -1,4 +1,12 @@
+<<<<<<< HEAD
 node_modules
 dist
 .DS_Store
 *.local
+=======
+node_modules/
+dist/
+.env
+*.log
+.DS_Store
+>>>>>>> c3a3042c374007ee32c01dae692ef77fb9772563
